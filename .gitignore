@@ -1,0 +1,20 @@
+# Секретные файлы конфигурации
+main/src/ConfigSecrets.h
+main/src/ConfigSecrets.cpp
+
+# Build файлы
+main/build/
+*.bin
+*.elf
+*.map
+
+# Arduino IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Временные файлы
+*.tmp
+*.bak
+*~
+
