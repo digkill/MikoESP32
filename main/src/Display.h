@@ -41,8 +41,8 @@ const int FACE_W = 130;
 const int FACE_H = 100;
 const int FACE_R = 30;
 
-const int EYE_W = 32;
-const int EYE_H = 40;
+const int EYE_W = 48;
+const int EYE_H = 56;
 const int EYE_R = 12;
 const int EYE_SPACING = 18;
 

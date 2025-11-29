@@ -8,8 +8,10 @@
 #include "Logger.h"
 
 bool wakeWordDetected() {
+  // Проверяем нажатие кнопки BOOT (GPIO 0)
+  // LOW = нажата (так как используется INPUT_PULLUP)
   if (digitalRead(WAKE_BUTTON_PIN) == LOW) {
-    delay(30);
+    delay(30);  // Дебаунс
     if (digitalRead(WAKE_BUTTON_PIN) == LOW) {
       logMsg("WAKE", "Wake triggered by BOOT button");
       return true;
@@ -20,7 +22,8 @@ bool wakeWordDetected() {
 
 String captureUserSpeechAsText() {
   logMsg("LISTEN", "Waiting for text from Serial (15s timeout)");
-  Serial.println(F("Say something (type text into Serial and press Enter):"));
+  Serial.println();
+  Serial.println(F(">>> Say something (type text into Serial and press Enter):"));
   
   String line;
   unsigned long start = millis();

@@ -71,7 +71,7 @@ void drawRobotBase() {
   // Голова (тёмно-серый корпус)
   int headX = CX - HEAD_W / 2;
   int headY = CY - HEAD_H / 2;
-  gfx->fillRoundRect(headX, headY, HEAD_W, HEAD_H, HEAD_R, COLOR_BODY);
+ // gfx->fillRoundRect(headX, headY, HEAD_W, HEAD_H, HEAD_R, COLOR_BODY);
   
   // "Экран" лица (чёрный)
   int faceX = CX - FACE_W / 2;

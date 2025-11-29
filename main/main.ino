@@ -45,6 +45,14 @@ void setup() {
   pinMode(LCD_BL, OUTPUT);
   digitalWrite(LCD_BL, LOW);
   
+  // Выводим инструкцию для пользователя
+  Serial.println();
+  Serial.println(F("========================================"));
+  Serial.println(F("XiaoZhi AI Assistant Ready!"));
+  Serial.println(F("Press BOOT button to activate assistant"));
+  Serial.println(F("========================================"));
+  Serial.println();
+  
   // Инициализация дисплея
   if (!initDisplay()) {
     logMsg("SETUP", "Display init failed! Stopping.");
